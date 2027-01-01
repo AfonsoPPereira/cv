@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Afonso Pereira — Senior Software Engineer &amp; AVP</title>
+<style>
+@font-face { font-family: R; src: url(fonts/roboto-latin-400-normal.woff2) }
+@font-face { font-family: R; font-style: italic; src: url(fonts/roboto-latin-400-italic.woff2) }
+@font-face { font-family: R; font-weight: 700; src: url(fonts/roboto-latin-700-normal.woff2) }
+@page { size: A4; margin: 0 }
+* { margin: 0; padding: 0; box-sizing: border-box }
+body { font: 10pt/15pt R; color: #334155 }
+.page { position: relative; height: 296.9mm; padding: 42pt 45pt 0; overflow: hidden }
+.page + .page { break-before: page }
+h1 { font-size: 21pt; line-height: 26pt; color: #0f294a }
+.role { margin: 3pt 0 6pt; font-size: 11pt; font-weight: 700; color: #2563eb }
+.contact { color: #475569 }
+.contact + .contact { padding-bottom: 9pt; border-bottom: 2pt solid #0f294a }
+.contact i { margin: 0 4pt; font-style: normal; color: #94a3b8 }
+h2 { margin: 21pt 0 10pt; padding-bottom: 4pt; border-bottom: .75pt solid #cbd5e1; font-size: 11.5pt; letter-spacing: .6pt; color: #0f294a }
+.page > h2:first-child { margin-top: 0 }
+h3 { font-size: 10.8pt; color: #0f172a }
+.row { display: flex; justify-content: space-between; align-items: baseline }
+.date { font-weight: 700; color: #2563eb }
+.org { margin: 1pt 0 7pt; color: #475569 }
+article + article { margin-top: 22pt }
+ul { padding-left: 12pt }
+li { margin-top: 5.5pt }
+li, p, dd { text-wrap: pretty }
+.keep { white-space: nowrap }
+a { color: #2563eb; text-decoration: none }
+dl { display: grid; grid-template-columns: 108pt 1fr; row-gap: 6pt }
+dt { font-weight: 700; color: #0f294a }
+footer { position: absolute; left: 45pt; right: 45pt; bottom: 26pt; display: flex; justify-content: space-between; font-size: 8.5pt; color: #64748b }
+</style>
+<body>
+<div class="page">
+  <h1>Afonso Pereira</h1>
+  <p class="role">Assistant Vice President (AVP) • Senior Software Engineer &amp; Full-Stack Developer</p>
+  <p class="contact">Lisbon, Portugal<span id="phone"></span><i>|</i><a href="mailto:afonsopinapereira@gmail.com">afonsopinapereira@gmail.com</a></p>
+  <p class="contact"><a href="https://afonsoppereira.github.io">afonsoppereira.github.io</a><i>|</i><a href="https://github.com/AfonsoPPereira">github.com/AfonsoPPereira</a><i>|</i><a href="https://www.linkedin.com/in/joao-afonso-pina-pereira/">linkedin.com/in/joao-afonso-pina-pereira</a></p>
+
+  <h2>EXECUTIVE SUMMARY</h2>
+  <p>Senior Software Engineer with 7+ years of experience designing, building, and scaling full-stack web applications, currently in enterprise fintech. Works mainly with Ruby on Rails, TypeScript, React, and PostgreSQL, and with event-driven services on Apache Kafka.</p>
+
+  <h2>PROFESSIONAL EXPERIENCE</h2>
+  <article>
+    <div class="row"><h3>Assistant Vice President (AVP) — Senior Software Engineer &amp; Developer</h3><span class="date">February 2023 – Present</span></div>
+    <p class="org"><b>iCapital • Lisbon, Portugal</b> (Promoted to AVP in February 2024)</p>
+    <ul>
+      <li><b>Full-Stack Platform Engineering:</b> Architect, develop, and maintain core fintech web applications using Ruby on Rails on the backend, TypeScript and React on the frontend, backed by PostgreSQL and GraphQL APIs.</li>
+      <li><b>Platform Modernization Initiative:</b> Key contributor to the architectural migration from a legacy monolith to a scalable Domain Services Architecture, decomposing core business entities (<em>Funds</em>, <em>Firms</em>, etc.) into 5+ decoupled domain microservices, alongside an external contractor team.</li>
+      <li><b>Event-Driven &amp; Asynchronous Systems:</b> Design and implement reliable inter-service communication and data streaming pipelines using Apache Kafka messaging across distributed services, covering 10+ business entities.</li>
+      <li><b>Technical Leadership &amp; Mentorship:</b> Mentor and onboard engineers joining the platform modernization team, and contribute to architecture reviews and engineering best practices.</li>
+      <li><b>Backend Quality:</b> Strengthened automated test coverage, helping reduce bugs in backend services.</li>
+      <li><b>AI-Assisted Development:</b> Use Claude Code and GitHub Copilot as AI assistants in day-to-day work.</li>
+    </ul>
+  </article>
+  <article>
+    <div class="row"><h3>Full-Stack Web Developer</h3><span class="date">December 2019 – December 2022</span></div>
+    <p class="org"><b>ADENE (Agency for Energy) • Lisbon, Portugal</b></p>
+    <ul>
+      <li>Engineered and maintained <em>Barómetro Eco.AP</em>, a public-sector resource consumption analytics platform built with open-source full-stack technologies.</li>
+      <li>Improved the <em>Barómetro Eco.AP</em> platform with a dashboard and real-time data.</li>
+      <li>Developed <em>Cinergia Físico</em>, an interactive expo kiosk application for Ciência Viva (CCV), handling end-to-end frontend, backend, and Linux server deployment.</li>
+    </ul>
+  </article>
+  <article>
+    <div class="row"><h3>Data Analysis &amp; QA Engineering Trainee</h3><span class="date">March 2019 – December 2019</span></div>
+    <p class="org"><b>EDP Comercial • Lisbon, Portugal</b></p>
+    <ul>
+      <li>Automated data processing, validation pipelines, and QA test reporting using Python (Pandas, OpenPyXL) and Excel VBA, cutting reporting time by half.</li>
+    </ul>
+  </article>
+  <footer><span>Afonso Pereira — Curriculum Vitae</span><span>Page 1 of 2</span></footer>
+</div>
+
+<div class="page">
+  <h2>TECHNICAL SKILLS</h2>
+  <dl>
+    <dt>Frontend</dt><dd>TypeScript, JavaScript (ES6+), React, Next.js, Vue.js (2/3 – Options &amp; Composition API), Nuxt 3, Quasar, Vuex, Tailwind CSS, Vuetify, Bootstrap</dd>
+    <dt>Backend</dt><dd>Ruby on Rails, Node.js, Express.js, Feathers (WebSockets), PHP 7.4/8, Laravel, Python (Django, Flask, Pandas, OpenPyXL), RESTful APIs, GraphQL</dd>
+    <dt>Architecture</dt><dd>Apache Kafka, Event-Driven Architecture, Monolith-to-Microservices Migration, <span class="keep">Domain-Driven</span> Design (DDD), Domain Services Architecture, Distributed Systems, System Design, MVC</dd>
+    <dt>Databases &amp; ORMs</dt><dd>PostgreSQL, MySQL, Redis, MongoDB, ActiveRecord, Eloquent, Sequelize, Mongoose, Data Modeling &amp; Query Optimization</dd>
+    <dt>DevOps &amp; Cloud</dt><dd>AWS, Docker, Docker Compose, Kubernetes, CI/CD Pipelines, Git, GitLab, GitHub, Nginx, Apache, PHP-FPM, Linux (Ubuntu, CentOS, Debian)</dd>
+    <dt>Testing &amp; Practices</dt><dd>RSpec, Jest, Vitest, Playwright, Automated Testing &amp; QA, Code Review, Agile, Scrum, Claude Code, GitHub Copilot</dd>
+  </dl>
+
+  <h2>SELECTED TECHNICAL PROJECTS</h2>
+  <article>
+    <div class="row"><h3>Payment Trail</h3><a href="https://github.com/AfonsoPPereira/payment-trail">github.com/AfonsoPPereira/payment-trail</a></div>
+    <p>Event-driven payments and double-entry ledger built with Next.js, TypeScript, Node.js, Apache Kafka, and PostgreSQL. Uses a transactional outbox and idempotent consumers to book each payment exactly once, verified by a CI test that kills services, Kafka, and the database.</p>
+  </article>
+  <article>
+    <div class="row"><h3>Split Offline</h3><span><a href="https://split-offline.onrender.com">split-offline.onrender.com</a> &nbsp;•&nbsp; <a href="https://github.com/AfonsoPPereira/split-offline">github.com/AfonsoPPereira/split-offline</a></span></div>
+    <p>Offline-first shared-expenses PWA built with React, TypeScript, IndexedDB, Ruby on Rails, and PostgreSQL. Features idempotent sync, per-field conflict resolution, and live updates via Action Cable, tested with RSpec, Vitest, and Playwright.</p>
+  </article>
+  <article>
+    <div class="row"><h3>Invest Watch</h3><a href="https://github.com/AfonsoPPereira/invest-watch">github.com/AfonsoPPereira/invest-watch</a></div>
+    <p>Stock and ETF ranking app built with SolidJS, TypeScript, Laravel, and PostgreSQL. Forecasts three-month gain and risk from daily prices and news headlines, backtests the model on past prices, and emails alerts, tested with PHPUnit, Vitest, and Playwright.</p>
+  </article>
+
+  <h2>EDUCATION</h2>
+  <div class="row"><h3>MSc in Electrotechnical and Computer Engineering (Major in Computers)</h3><span class="date">Sep 2013 – Jun 2019</span></div>
+  <p class="org">Instituto Superior Técnico (IST), University of Lisbon</p>
+
+  <h2>LANGUAGES</h2>
+  <p><b>Portuguese:</b> Native &nbsp;•&nbsp; <b>English:</b> Professional Working Proficiency (Full Technical &amp; Corporate Fluency)</p>
+  <footer><span>Afonso Pereira — Curriculum Vitae</span><span>Page 2 of 2</span></footer>
+</div>
+</body>
+</html>
